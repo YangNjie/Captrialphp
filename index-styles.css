@@ -1,0 +1,107 @@
+@charset "utf-8";
+
+/*
+    Student Advising
+	Final 
+    
+    Student Advising Home page 
+    Author: Cedric Glaser
+    Date:   10/12/2025
+
+    Filename: index-styles.css
+*/
+
+/* Header naviagtion styles */
+nav#header {
+    padding-left: 65px;
+}
+
+/* logo image styles */
+#logoImage {
+    padding-top: 13px;
+    padding-bottom: 13px;
+    width: 165px;
+    height: 82px;
+}
+
+/* Top navigation styles */
+nav#top {
+    position: relative;
+    z-index: 100;
+    width: 100%;
+    display: flex;
+    background-color: rgb(226,188,70);
+    height: 35px;
+    justify-content: right;
+    align-items: center;
+    padding-right: 5%;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+/* Full-width inputs */
+input[type=text], input[type=password] {
+  width: 10%;
+  padding: 12px 20px;
+  margin: 8px 0;
+  display: inline-block;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+/* Set a style for all buttons */
+button#submit {
+  background-color: #0056B3;
+  color: white;
+  padding: 14px 20px;
+  margin: 8px 0;
+  border: none;
+  cursor: pointer;
+  width: 50%;
+}
+
+/* Set stiles for tables/ table buttons*/
+table#AvailableCourseTable {
+    width: 49%;
+    border-collapse: collapse;
+    border-color:  black;
+    background-color: rgb(226,188,70);
+}
+
+table button {
+  color: white;
+  background-color: #0056B3;
+  padding: 14px 20px;
+  margin: 8px 0;
+  border: none;
+  cursor: pointer;
+  width: 90%;
+}
+
+#tableContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-top: 20px;
+}
+
+table#SelectedCourseTable {
+    width: 50%;
+    border-collapse: collapse;
+    border-color:  black;
+    background-color: rgb(226,188,70);
+    margin-left: 5px;
+}
+
+tr, th, td {
+    border: 1px solid black;
+    padding: 8px;
+    text-align: left;
+}
+
+
+th {
+    background-color: #006b9e;
+}
